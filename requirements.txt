@@ -1,0 +1,5 @@
+requests
+python-dotenv
+requests-cache
+twilio
+pandas

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Environment
+.env
+venv/
+.venv/
+env/
+flight_cache*
+
+# System/Editor
+.DS_Store
+.vscode/
+.idea/
