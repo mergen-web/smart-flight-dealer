@@ -39,7 +39,7 @@ This system acts as a personal travel intelligence agent. It monitors flight pri
     Open your new `.env` file and fill in your credentials for Sheety, SerpApi, and Twilio.
 
 ### 2. Set up your Google Sheet
-1.  Create a copy of [this template spreadsheet](https://docs.google.com/spreadsheets/d/1YDEoW9P3nSshQER66M64AbH7X92E7u2u_8u6qK2B9j0/edit?usp=sharing).
+1.  Create a copy of [this template spreadsheet](https://docs.google.com/spreadsheets/d/1wWEn0GeDE69DeBrITZUZbkte2CuSZc0MbI8vcD0VvQA/edit?usp=sharing).
 2.  Add the cities you want to visit and your target budget price.
 
 ### 3. Run the Bot
